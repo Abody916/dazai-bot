@@ -1,2 +1,1 @@
-# dazai bot
 
